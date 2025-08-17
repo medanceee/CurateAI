@@ -1,0 +1,5 @@
+tensorflow>=2.12.0
+opencv-python>=4.7.0
+pillow>=9.0.0
+numpy>=1.21.0
+rawpy>=0.18.0
